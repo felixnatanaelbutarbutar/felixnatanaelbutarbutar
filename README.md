@@ -22,3 +22,13 @@ Diploma (D3) Information Technology student at Institut Teknologi Del with hands
 [![](https://visitcount.itsvg.in/api?id=felixnatanaelbutarbutar&icon=3&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+<!-- GITHUBWALLPAPER:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://pub-98d2cd4dac4e4a9d899b190ba95f3ace.r2.dev/cards/9enqm567hmvwx0hgewboecur-dark.svg?v=1785745282620">
+  <source media="(prefers-color-scheme: light)" srcset="https://pub-98d2cd4dac4e4a9d899b190ba95f3ace.r2.dev/cards/9enqm567hmvwx0hgewboecur-light.svg?v=1785745282620">
+  <img alt="GitHub profile card" src="https://pub-98d2cd4dac4e4a9d899b190ba95f3ace.r2.dev/cards/9enqm567hmvwx0hgewboecur-dark.svg?v=1785745282620">
+</picture>
+<p align="right"><sub><a href="https://githubwallpaper.com">made with githubwallpaper.com</a></sub></p>
+<!-- GITHUBWALLPAPER:END -->
